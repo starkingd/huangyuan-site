@@ -1,9 +1,7 @@
-# 荒原
+# 《荒原》官网已迁移
 
-[![荒原](media/huangyuan.png)](https://starkingd.github.io/huangyuan-site/)
+官网和游戏源码已合并到 [starkingd/huangyuan](https://github.com/starkingd/huangyuan)。
 
-五分钟，三格背包。带着刚到手的刻印撤离，还是再赌一把，挑战遗迹领主？
+**[进入官网](https://starkingd.github.io/huangyuan/)** · [直接试玩](https://starkingd.github.io/huangyuan/play/) · [实机预告](https://starkingd.github.io/huangyuan/#trailer)
 
-**[进入官网](https://starkingd.github.io/huangyuan-site/)** · [实机预告片](https://starkingd.github.io/huangyuan-site/#trailer) · [刻印实战](https://starkingd.github.io/huangyuan-site/#watch) · [出征手札](https://starkingd.github.io/huangyuan-site/#systems)
-
-本仓库仅用于展示《荒原》的游戏画面与玩法。
+这里保留旧网址的跳转和旧版媒体链接。新版本、反馈与代码贡献请前往[主仓库](https://github.com/starkingd/huangyuan)。
